@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JV Maintenance Congo — Maintenance industrielle à Pointe-Noire</title>
+<meta name="description" content="JV Maintenance (Jean Vicinte Maintenance SARLU) : maintenance industrielle, génie civil, électricité, nettoyage et mise à disposition de personnel qualifié pour le pétrole, le maritime et l'industrie à Pointe-Noire et Brazzaville, Congo. Depuis 2010.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://mikenikiniki-netizen.github.io/jv-maintenance-site/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="JV Maintenance — Services de maintenance industrielle au Congo">
+<meta property="og:description" content="Maintenance industrielle, génie civil, électricité, nettoyage et personnel qualifié pour le pétrole, le maritime et l'industrie à Pointe-Noire, Congo. Depuis 2010.">
+<meta property="og:image" content="technicians.png">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="jvm-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout concept: an industrial field-report ledger — numbered domain cards, role manifests by sector, a client wordmark wall */
+:root{
+  --bg:#f3f5f7;
+  --surface:#ffffff;
+  --ink:#121a22;
+  --muted:#5b6670;
+  --line:#dbe1e7;
+  --accent:#1c6fd6;
+  --accent-ink:#ffffff;
+  --red:#d03c2f;
+  --navy:#0b1f33;
+  --navy-line:#1d3652;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#10151a;
+    --surface:#181f26;
+    --ink:#e8edf1;
+    --muted:#92a0ab;
+    --line:#2b353e;
+    --accent:#4e93e8;
+    --accent-ink:#06121f;
+    --red:#e2584b;
+    --navy:#070f18;
+    --navy-line:#1a2b3c;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10151a;
+  --surface:#181f26;
+  --ink:#e8edf1;
+  --muted:#92a0ab;
+  --line:#2b353e;
+  --accent:#4e93e8;
+  --accent-ink:#06121f;
+  --red:#e2584b;
+  --navy:#070f18;
+  --navy-line:#1a2b3c;
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  font-size:16px;
+  line-height:1.55;
+}
+h1,h2,h3{
+  font-family:'Space Grotesk',system-ui,sans-serif;
+  text-wrap:balance;
+  margin:0;
+}
+a{color:inherit}
+.wrap{
+  max-width:1100px;
+  margin:0 auto;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));
+  padding-right:max(16px, env(safe-area-inset-right, 0px));
+}
+.eyebrow{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:.76rem;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--accent);
+  font-weight:600;
+}
+
+/* header */
+header{
+  position:sticky;
+  top:env(safe-area-inset-top, 0px);
+  z-index:20;
+  background:color-mix(in srgb, var(--navy) 95%, transparent);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--navy-line);
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0 0 auto;
+  height:env(safe-area-inset-top, 0px);
+  z-index:20;
+  background:var(--navy);
+}
+.nav{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding-block:.6rem;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+}
+.brand-logo{
+  background:#fff;
+  border-radius:5px;
+  padding:.4rem .75rem;
+  display:flex;
+  align-items:center;
+  line-height:0;
+}
+.brand-logo img{
+  display:block;
+  height:48px;
+  width:auto;
+}
+@media (max-width:480px){
+  .brand-logo img{height:38px}
+}
+.navlinks{
+  display:flex;
+  gap:1.5rem;
+  font-size:.86rem;
+  color:#c7d2db;
+}
+.navlinks a{text-decoration:none}
+.navlinks a:hover{color:#fff}
+.navcall{
+  background:var(--accent);
+  color:var(--accent-ink);
+  padding:.5rem .9rem;
+  border-radius:3px;
+  font-size:.82rem;
+  font-weight:600;
+  text-decoration:none;
+  white-space:nowrap;
+}
+@media (max-width:720px){ .navlinks{display:none} }
+
+/* hero */
+.hero{
+  background:var(--navy);
+  margin-top:calc(-1 * env(safe-area-inset-top, 0px));
+  color:#eef2f5;
+}
+.hero-inner{
+  padding-top:calc(env(safe-area-inset-top, 0px) + 3.4rem);
+  padding-bottom:3.6rem;
+  display:grid;
+  grid-template-columns:1.15fr .95fr;
+  gap:2.4rem;
+  align-items:center;
+}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr}
+}
+.hero-media{
+  position:relative;
+  border-radius:6px;
+  overflow:hidden;
+  border:1px solid var(--navy-line);
+  aspect-ratio:4/3;
+}
+.hero-media img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.hero-media figcaption{
+  position:absolute;
+  left:.9rem;
+  bottom:.9rem;
+  background:color-mix(in srgb, var(--navy) 80%, transparent);
+  border:1px solid var(--navy-line);
+  color:#e7edf2;
+  font-size:.76rem;
+  padding:.4rem .7rem;
+  border-radius:3px;
+  backdrop-filter:blur(3px);
+}
+.hero .eyebrow{color:#7fb4f5}
+.hero h1{
+  font-size:clamp(2rem,5vw,3.3rem);
+  line-height:1.07;
+  margin-top:.6rem;
+  max-width:18ch;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{
+  color:#aebccb;
+  max-width:50ch;
+  font-size:1.03rem;
+  margin-top:.9rem;
+}
+.hero-quote{
+  margin-top:1.4rem;
+  font-family:'Space Grotesk',sans-serif;
+  font-size:1rem;
+  color:#dbe6ef;
+  border-left:2px solid var(--accent);
+  padding-left:.9rem;
+  max-width:42ch;
+}
+.hero-ctas{
+  display:flex;
+  gap:.9rem;
+  flex-wrap:wrap;
+  margin-top:1.5rem;
+}
+.btn{
+  display:inline-block;
+  padding:.8rem 1.3rem;
+  border-radius:3px;
+  font-weight:600;
+  font-size:.92rem;
+  text-decoration:none;
+  border:1px solid transparent;
+}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-ghost{color:#f2f5f8;border-color:#33506b}
+
+.hero-strip{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  border-top:1px solid var(--navy-line);
+  gap:0;
+}
+.hero-strip div{
+  padding:1rem 0;
+  border-right:1px solid var(--navy-line);
+}
+.hero-strip div:last-child{border-right:none}
+.hero-strip b{
+  display:block;
+  color:#fff;
+  font-family:'Space Grotesk',sans-serif;
+  font-size:1.35rem;
+}
+.hero-strip span{
+  color:#8ea0b1;
+  font-size:.74rem;
+  letter-spacing:.03em;
+}
+@media (max-width:720px){
+  .hero-strip{grid-template-columns:repeat(2,1fr)}
+  .hero-strip div:nth-child(2){border-right:none}
+}
+
+/* sections */
+section{padding-block:3.6rem}
+.section-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:1.5rem;
+  flex-wrap:wrap;
+  margin-bottom:2.1rem;
+  border-bottom:1px solid var(--line);
+  padding-bottom:1.1rem;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,3vw,2rem);
+  margin-top:.3rem;
+}
+.section-head p{
+  color:var(--muted);
+  max-width:38ch;
+  font-size:.94rem;
+}
+
+/* about */
+.about-grid{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:2.4rem;
+}
+@media (max-width:760px){ .about-grid{grid-template-columns:1fr} }
+.about-grid p{color:var(--muted);font-size:.98rem;margin:0 0 1rem}
+.about-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:4px;
+  padding:1.6rem;
+}
+.about-card h3{font-size:1.02rem;margin-bottom:.9rem}
+.about-card ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.92rem;display:grid;gap:.5rem}
+
+/* services grid */
+.services{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1px;
+  background:var(--line);
+  border:1px solid var(--line);
+}
+@media (max-width:860px){ .services{grid-template-columns:repeat(2,1fr)} }
+@media (max-width:560px){ .services{grid-template-columns:1fr} }
+.service{
+  background:var(--surface);
+  padding:1.6rem 1.5rem;
+}
+.service .num{
+  font-family:'Space Grotesk',sans-serif;
+  color:var(--accent);
+  font-weight:700;
+  font-size:.82rem;
+}
+.service h3{font-size:1.02rem;margin-top:.7rem}
+.service p{color:var(--muted);font-size:.88rem;margin-top:.45rem}
+
+/* expertise */
+.expertise{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.2rem;
+}
+@media (max-width:860px){ .expertise{grid-template-columns:1fr} }
+.xcard{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:4px;
+  padding:1.6rem;
+}
+.xcard .tag{
+  display:inline-block;
+  font-size:.72rem;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--red);
+  font-weight:700;
+  margin-bottom:.5rem;
+}
+.xcard h3{font-size:1.1rem}
+.xcard p{color:var(--muted);font-size:.86rem;margin:.6rem 0 1rem}
+.rolelist{
+  list-style:none;
+  margin:0;padding:0;
+  display:grid;
+  gap:.5rem;
+  font-size:.9rem;
+}
+.rolelist li{
+  display:flex;
+  align-items:baseline;
+  gap:.5rem;
+}
+.rolelist li::before{
+  content:"";
+  width:6px;height:6px;
+  border-radius:50%;
+  background:var(--accent);
+  flex:none;
+  transform:translateY(-2px);
+}
+
+/* competences */
+.comp-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2.4rem;
+}
+@media (max-width:760px){ .comp-grid{grid-template-columns:1fr} }
+.comp-grid h3{font-size:1rem;margin-bottom:.9rem}
+.comp-grid ul{margin:0;padding:0;list-style:none;display:grid;gap:.6rem;font-size:.92rem;color:var(--muted)}
+.comp-grid li{
+  padding-left:1.4rem;
+  position:relative;
+}
+.comp-grid li::before{
+  content:"";
+  position:absolute;left:0;top:.5em;
+  width:8px;height:2px;
+  background:var(--accent);
+}
+
+/* values */
+.values{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:1px;
+  background:var(--line);
+  border:1px solid var(--line);
+}
+@media (max-width:860px){ .values{grid-template-columns:repeat(2,1fr)} }
+@media (max-width:480px){ .values{grid-template-columns:1fr} }
+.value{
+  background:var(--surface);
+  padding:1.5rem 1.3rem;
+}
+.value h3{font-size:.96rem}
+.value p{color:var(--muted);font-size:.85rem;margin-top:.5rem}
+
+/* equipment */
+.equip-grid{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:2.4rem;
+}
+@media (max-width:760px){ .equip-grid{grid-template-columns:1fr} }
+.taglist{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.tag-pill{
+  border:1px solid var(--line);
+  background:var(--surface);
+  border-radius:999px;
+  padding:.45rem .9rem;
+  font-size:.84rem;
+}
+.brand-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.8rem;
+  margin-top:1rem;
+}
+.brand-chip{
+  border:1px solid var(--line);
+  border-radius:4px;
+  padding:.7rem 1rem;
+  background:var(--surface);
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:700;
+  font-size:.92rem;
+  letter-spacing:.01em;
+}
+
+/* clients */
+.clients{
+  background:var(--navy);
+  border-radius:4px;
+  padding:2.2rem 1.8rem;
+}
+.clients .eyebrow{color:#7fb4f5;margin-bottom:.8rem;display:block}
+.client-wall{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:.8rem;
+}
+@media (max-width:760px){ .client-wall{grid-template-columns:repeat(3,1fr)} }
+@media (max-width:480px){ .client-wall{grid-template-columns:repeat(2,1fr)} }
+.client-chip{
+  border:1px solid var(--navy-line);
+  border-radius:3px;
+  padding:.8rem .7rem;
+  text-align:center;
+  color:#dbe6ef;
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:600;
+  font-size:.82rem;
+}
+
+/* contact */
+.contact-grid{
+  display:grid;
+  grid-template-columns:1.1fr 1fr;
+  gap:2.5rem;
+}
+@media (max-width:760px){ .contact-grid{grid-template-columns:1fr} }
+.contact-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:4px;
+  padding:1.8rem;
+  margin-bottom:1.2rem;
+}
+.contact-card h3{font-size:.9rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1rem}
+.contact-card dl{margin:0;display:grid;gap:1rem}
+.contact-card dt{
+  font-size:.76rem;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+  color:var(--muted);
+}
+.contact-card dd{
+  margin:.2rem 0 0;
+  font-size:1rem;
+  font-weight:600;
+  user-select:all;
+}
+.copybtn{
+  font-size:.74rem;
+  color:var(--accent);
+  border:none;
+  background:none;
+  padding:0;
+  margin-left:.5rem;
+  cursor:pointer;
+  font-weight:600;
+}
+
+form{display:grid;gap:1rem}
+label{font-size:.8rem;color:var(--muted);display:block;margin-bottom:.35rem}
+input,textarea,select{
+  width:100%;
+  font:inherit;
+  padding:.7rem .8rem;
+  border:1px solid var(--line);
+  border-radius:3px;
+  background:var(--bg);
+  color:var(--ink);
+}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.submit{
+  background:var(--accent);
+  color:var(--accent-ink);
+  border:none;
+  padding:.85rem 1.2rem;
+  border-radius:3px;
+  font-weight:600;
+  font-size:.95rem;
+  cursor:pointer;
+}
+.formnote{font-size:.78rem;color:var(--muted)}
+.formok{
+  display:none;
+  background:#e7f1e9;
+  color:#1f5c2a;
+  border:1px solid #bcdcc0;
+  padding:.8rem 1rem;
+  border-radius:3px;
+  font-size:.86rem;
+}
+@media (prefers-color-scheme:dark){ .formok{background:#17291a;color:#9fd9a6;border-color:#2b4a30} }
+:root[data-theme="dark"] .formok{background:#17291a;color:#9fd9a6;border-color:#2b4a30}
+
+footer{
+  border-top:1px solid var(--line);
+  padding-block:2rem;
+  color:var(--muted);
+  font-size:.8rem;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:.6rem;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <div class="brand-logo"><img src="jvm-logo.jpg" alt="JV Maintenance"></div>
+    </div>
+    <nav class="navlinks">
+      <a href="#domaines">Domaines</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#clients">Clients</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="navcall" href="#contact">Nous contacter</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="eyebrow">Jean Vicinte Maintenance SARLU — Pointe-Noire, République du Congo</div>
+      <h1>La maintenance industrielle, <em>au service de vos opérations</em>.</h1>
+      <p>Depuis 2010, JV Maintenance accompagne les acteurs du pétrole, du maritime et de l'industrie au Congo : maintenance, génie civil, électricité, nettoyage, mise à disposition de personnel qualifié et location d'équipements.</p>
+      <div class="hero-quote">« L'homme, au cœur de l'économie, l'économie au cœur de l'homme. »</div>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#contact">Demander un devis</a>
+        <a class="btn btn-ghost" href="#domaines">Voir nos domaines d'activité</a>
+      </div>
+    </div>
+    <figure class="hero-media">
+      <img src="technicians.png" alt="Techniciens JV Maintenance sur un site industriel">
+      <figcaption>Nos équipes sur site</figcaption>
+    </figure>
+  </div>
+  <div class="wrap">
+    <div class="hero-strip">
+      <div><b>2010</b><span>création de l'entreprise</span></div>
+      <div><b>2 villes</b><span>Pointe-Noire &amp; Brazzaville</span></div>
+      <div><b>3</b><span>secteurs : forage, shipping, catering</span></div>
+      <div><b>4</b><span>marques distribuées</span></div>
+    </div>
+  </div>
+</div>
+
+<section class="wrap">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Qui sommes-nous</div>
+      <h2>Une entreprise industrielle congolaise intégrée</h2>
+    </div>
+  </div>
+  <div class="about-grid">
+    <div>
+      <p>JV Maintenance privilégie une approche humaine et responsable pour établir une présence solide comme partenaire de confiance. Depuis 2010, nous avons rassemblé une équipe qualifiée et chevronnée capable de gérer avec succès des projets de toutes envergures et complexités. Notre force réside dans notre équipe unie et dévouée, partageant un objectif commun.</p>
+      <p>Entreprise industrielle intégrée, JV Maintenance s'est diversifiée en développant une division de sous-traitance et de services spécialisée dans la maintenance industrielle, tirant parti de son expertise en production. Notre équipe excelle dans la gestion des délais de traitement des projets, quelle que soit leur taille ou leur complexité.</p>
+      <p><strong>Notre mission :</strong> offrir des solutions personnalisées et performantes pour accompagner nos partenaires dans la réalisation de leurs objectifs, avec succès et durabilité.</p>
+    </div>
+    <div class="about-card">
+      <h3>Nos objectifs</h3>
+      <ul>
+        <li>Proposer des services d'exception et élever continuellement nos standards de performance</li>
+        <li>Étendre notre présence sur de nouveaux marchés en respectant l'environnement</li>
+        <li>Nouer des partenariats durables avec nos clients</li>
+        <li>Devenir un leader reconnu de la maintenance industrielle au Congo</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="domaines" class="wrap">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Nos domaines d'activité</div>
+      <h2>Une offre multitechnique, d'un seul interlocuteur</h2>
+    </div>
+    <p>La diversité de nos secteurs d'activité constitue notre principale force : une vision globale indispensable à la réussite de vos projets.</p>
+  </div>
+  <div class="services">
+    <div class="service">
+      <div class="num">01</div>
+      <h3>Maintenance industrielle</h3>
+      <p>Soudure, tuyauterie, métallurgie et sablage, pour vos installations industrielles et pétrolières.</p>
+    </div>
+    <div class="service">
+      <div class="num">02</div>
+      <h3>Génie civil &amp; structure</h3>
+      <p>Architecture, construction métallique, notes de calcul, peinture et revêtements spéciaux.</p>
+    </div>
+    <div class="service">
+      <div class="num">03</div>
+      <h3>Électricité &amp; climatisation</h3>
+      <p>Électricité générale, froid et climatisation pour sites tertiaires et industriels.</p>
+    </div>
+    <div class="service">
+      <div class="num">04</div>
+      <h3>Menuiserie bois &amp; aluminium</h3>
+      <p>Fabrication et pose sur mesure, en atelier comme sur site.</p>
+    </div>
+    <div class="service">
+      <div class="num">05</div>
+      <h3>Nettoyage &amp; environnement</h3>
+      <p>Nettoyage, gestion des déchets, entretien des espaces verts, assainissement 3D, traitement des eaux usées et approvisionnement en eau des navires.</p>
+    </div>
+    <div class="service">
+      <div class="num">06</div>
+      <h3>Fournitures &amp; équipements</h3>
+      <p>Équipements administratifs et pétroliers, fournitures de bureau et matériel professionnel.</p>
+    </div>
+    <div class="service">
+      <div class="num">07</div>
+      <h3>Location &amp; vente de matériel</h3>
+      <p>Véhicules, groupes électrogènes, engins de chantier : à la location ou à la vente.</p>
+    </div>
+    <div class="service">
+      <div class="num">08</div>
+      <h3>Mise à disposition de personnel</h3>
+      <p>Personnel qualifié pour vos chantiers et opérations, du forage au catering.</p>
+    </div>
+    <div class="service">
+      <div class="num">09</div>
+      <h3>Transport &amp; logistique</h3>
+      <p>Organisation du transport de personnel, de matériel et de marchandises.</p>
+    </div>
+  </div>
+</section>
+
+<section id="expertise" class="wrap">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Notre expertise</div>
+      <h2>Un accompagnement sur mesure, forage, shipping et catering</h2>
+    </div>
+    <p>Des équipes qualifiées, prêtes à répondre précisément aux besoins des entreprises du pétrole, du maritime et de la restauration industrielle.</p>
+  </div>
+  <div class="expertise">
+    <div class="xcard">
+      <span class="tag">Forage</span>
+      <h3>Personnel qualifié pour vos opérations de forage</h3>
+      <p>Des professionnels expérimentés, notamment :</p>
+      <ul class="rolelist">
+        <li>Accrocheurs</li>
+        <li>Soudeurs</li>
+        <li>Hommes de pont</li>
+        <li>Assistants driller</li>
+        <li>Surveillants de bassin</li>
+        <li>Grutiers</li>
+        <li>Cuisiniers</li>
+        <li>Radiomans</li>
+        <li>Pompmans</li>
+      </ul>
+    </div>
+    <div class="xcard">
+      <span class="tag">Shipping &amp; Supply</span>
+      <h3>Une équipe dédiée à vos opérations maritimes</h3>
+      <p>Pour répondre aux exigences de vos opérations maritimes :</p>
+      <ul class="rolelist">
+        <li>Matelots</li>
+        <li>Mécaniciens</li>
+        <li>Graisseurs</li>
+        <li>Boscos</li>
+      </ul>
+    </div>
+    <div class="xcard">
+      <span class="tag">Catering</span>
+      <h3>Restauration et logistique alimentaire</h3>
+      <p>Des solutions sur mesure et complètes, incluant :</p>
+      <ul class="rolelist">
+        <li>Cuisiniers</li>
+        <li>Assistants cuisiniers</li>
+        <li>Serveurs</li>
+        <li>Plongeurs</li>
+        <li>Comboss</li>
+        <li>Hommes à tout faire</li>
+        <li>Fourniture alimentaire</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Compétences</div>
+      <h2>De l'étude de faisabilité à l'exécution</h2>
+    </div>
+  </div>
+  <div class="comp-grid">
+    <div>
+      <h3>Compétences techniques</h3>
+      <ul>
+        <li>Études de faisabilité</li>
+        <li>Conception préliminaire</li>
+        <li>Rédaction des cahiers des charges et exigences techniques</li>
+        <li>Méthodologies et calculs</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Pilotage de projet</h3>
+      <ul>
+        <li>Contrôle de la qualité</li>
+        <li>Gestion des coûts</li>
+        <li>Santé et sécurité au travail</li>
+        <li>Gestion de la chaîne d'approvisionnement</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="equipe" class="wrap">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Équipe</div>
+      <h2>Une équipe jeune, dynamique et passionnée</h2>
+    </div>
+    <p>Notre équipe est composée de professionnels talentueux, formés académiquement, prêts à relever les défis les plus exigeants.</p>
+  </div>
+  <div class="values">
+    <div class="value">
+      <h3>Humanité</h3>
+      <p>Une approche relationnelle positive et ouverte, empreinte de responsabilité.</p>
+    </div>
+    <div class="value">
+      <h3>Esprit d'innovation</h3>
+      <p>Toujours à la recherche de nouvelles idées et solutions.</p>
+    </div>
+    <div class="value">
+      <h3>Communication &amp; négociation</h3>
+      <p>Une attitude convaincante et persuasive face à nos partenaires.</p>
+    </div>
+    <div class="value">
+      <h3>Mobilité &amp; polyvalence</h3>
+      <p>Une adaptabilité sans faille pour faire face à tous les contextes professionnels.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Vente &amp; location d'équipements</div>
+      <h2>Du matériel disponible, des marques reconnues</h2>
+    </div>
+  </div>
+  <div class="equip-grid">
+    <div>
+      <p style="color:var(--muted);font-size:.95rem;margin:0">Nous proposons également des solutions adaptées en vente et location :</p>
+      <div class="taglist">
+        <span class="tag-pill">Compresseurs d'air</span>
+        <span class="tag-pill">Groupes de soudage autonomes</span>
+        <span class="tag-pill">Motopompes industrielles</span>
+        <span class="tag-pill">Groupes électrogènes 4 à 360 kVA</span>
+        <span class="tag-pill">Manuscopiques</span>
+        <span class="tag-pill">Grues HIAB</span>
+        <span class="tag-pill">Unités d'hydrocurage</span>
+      </div>
+    </div>
+    <div>
+      <p style="color:var(--muted);font-size:.95rem;margin:0">Distributeur officiel au Congo des marques :</p>
+      <div class="brand-row">
+        <span class="brand-chip">Perkins</span>
+        <span class="brand-chip">Denair</span>
+        <span class="brand-chip">Thomson</span>
+        <span class="brand-chip">Emerson</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="clients" class="wrap">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Ils nous font confiance</div>
+      <h2>Partenaires et donneurs d'ordre</h2>
+    </div>
+  </div>
+  <div class="clients">
+    <div class="client-wall">
+      <div class="client-chip">SPIE</div>
+      <div class="client-chip">Baker Hughes</div>
+      <div class="client-chip">SNPC</div>
+      <div class="client-chip">CORAF</div>
+      <div class="client-chip">Port Autonome de Pointe-Noire</div>
+      <div class="client-chip">SCLOG</div>
+      <div class="client-chip">Servtec</div>
+      <div class="client-chip">FONEA</div>
+      <div class="client-chip">CFO</div>
+      <div class="client-chip">Hydrotech</div>
+      <div class="client-chip">Assurances et Réassurances du Congo</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="wrap">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Contact</div>
+      <h2>Parlons de votre projet</h2>
+    </div>
+    <p>Nos équipes répondent sous 48h à toute demande de devis ou de référencement fournisseur.</p>
+  </div>
+  <div class="contact-grid">
+    <div>
+      <div class="contact-card">
+        <h3>Siège — Pointe-Noire</h3>
+        <dl>
+          <div>
+            <dt>Adresse</dt>
+            <dd style="font-weight:500">Hôtel la Côtière, 33 avenue Amilcar Cabral, centre-ville de Pointe-Noire, République du Congo</dd>
+          </div>
+          <div>
+            <dt>Téléphone</dt>
+            <dd id="phone1">+242 05 541 12 20 <button class="copybtn" data-copy="phone1">copier</button></dd>
+          </div>
+          <div>
+            <dt>Téléphone / WhatsApp</dt>
+            <dd id="phone2">+242 04 478 60 60 <button class="copybtn" data-copy="phone2">copier</button></dd>
+          </div>
+          <div>
+            <dt>Téléphone</dt>
+            <dd id="phone3">+242 06 690 44 30 <button class="copybtn" data-copy="phone3">copier</button></dd>
+          </div>
+          <div>
+            <dt>E-mail</dt>
+            <dd id="email">jvprestamaint110@gmail.com <button class="copybtn" data-copy="email">copier</button></dd>
+          </div>
+        </dl>
+      </div>
+      <div class="contact-card">
+        <h3>Bureau — Brazzaville</h3>
+        <dl>
+          <div>
+            <dt>Adresse</dt>
+            <dd style="font-weight:500">Plateaux des 15 ans, Brazzaville, République du Congo</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+    <div class="contact-card" style="margin-bottom:0">
+      <form id="devisForm">
+        <div>
+          <label for="nom">Nom et société</label>
+          <input id="nom" required>
+        </div>
+        <div>
+          <label for="mail">E-mail</label>
+          <input id="mail" type="email" required>
+        </div>
+        <div>
+          <label for="besoin">Nature du besoin</label>
+          <select id="besoin">
+            <option>Maintenance industrielle</option>
+            <option>Génie civil</option>
+            <option>Électricité / froid et climatisation</option>
+            <option>Nettoyage / environnement</option>
+            <option>Mise à disposition de personnel (forage, shipping, catering)</option>
+            <option>Location / vente d'équipements</option>
+            <option>Référencement fournisseur</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div>
+          <label for="msg">Message</label>
+          <textarea id="msg" rows="3" placeholder="Décrivez votre projet ou votre besoin"></textarea>
+        </div>
+        <button class="submit" type="submit">Envoyer la demande</button>
+        <div class="formok" id="formok">Merci, votre demande a bien été enregistrée. Nous vous recontactons sous 48h.</div>
+        <p class="formnote">En soumettant ce formulaire, vous acceptez d'être recontacté au sujet de votre demande.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <span>© 2026 JV Maintenance (Jean Vicinte Maintenance SARLU) — Pointe-Noire &amp; Brazzaville, République du Congo.</span>
+  <span>Distributeur officiel Perkins · Denair · Thomson · Emerson</span>
+</footer>
+
+<script>
+document.querySelectorAll('.copybtn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var target = document.getElementById(btn.dataset.copy);
+    var text = target.childNodes[0].textContent.trim();
+    var done = function(){
+      var old = btn.textContent;
+      btn.textContent = 'copié';
+      setTimeout(function(){ btn.textContent = old; }, 1500);
+    };
+    try{
+      navigator.clipboard.writeText(text).then(done).catch(function(){
+        var r = document.createRange();
+        r.selectNodeContents(target);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(r);
+        done();
+      });
+    }catch(e){
+      var r = document.createRange();
+      r.selectNodeContents(target);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(r);
+      done();
+    }
+  });
+});
+
+document.getElementById('devisForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  document.getElementById('formok').style.display = 'block';
+  this.reset();
+});
+</script>
+</body>
+</html>
