@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mikenikiniki-netizen.github.io/jv-maintenance-site/sitemap.xml
+Sitemap: https://jvmaintenance.cg/sitemap.xml
